@@ -1,0 +1,11 @@
+.env
+node_modules/
+__pycache__/
+venv/
+.venv/
+*.pyc
+chroma_db/
+vectorstore/
+faiss_index/
+data/
+.DS_Store
